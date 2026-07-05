@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NourAI - Votre assistante IA qui remplit votre agenda automatiquement. Réduction de 70% des appels entrants, disponible 24h/24 en arabe, français et anglais.">
+    <meta name="keywords" content="assistant IA, prise de rendez-vous, automatisation, secrétariat virtuel, chatbot">
+    <title>NourAI — Votre assistante IA qui remplit votre agenda</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <!-- ========================================
+         HEADER / NAVIGATION
+         ======================================== -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="24" r="20" fill="url(#logo-gradient)" opacity="0.2"/>
+                        <circle cx="24" cy="24" r="16" stroke="url(#logo-gradient)" stroke-width="2"/>
+                        <path d="M24 16V24L30 28" stroke="url(#logo-gradient)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="24" cy="24" r="3" fill="url(#logo-gradient)"/>
+                        <defs>
+                            <linearGradient id="logo-gradient" x1="0" y1="0" x2="48" y2="48">
+                                <stop stop-color="#3b82f6"/>
+                                <stop offset="1" stop-color="#06b6d4"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <span class="logo-text">Nour<span class="logo-accent">AI</span></span>
+            </a>
+
+            <nav class="nav-desktop" aria-label="Navigation principale">
+                <a href="#fonctionnement" class="nav-link">Fonctionnement</a>
+                <a href="#secteurs" class="nav-link">Secteurs</a>
+                <a href="#tarifs" class="nav-link">Tarifs</a>
+                <a href="pages/temoignages.html" class="nav-link">Témoignages</a>
+                <a href="pages/blog.html" class="nav-link">Blog</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="pages/demo.html" class="btn btn-primary btn-small">Démo gratuite</a>
+                <button class="mobile-menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+            <nav class="mobile-nav" aria-label="Navigation mobile">
+                <a href="#fonctionnement" class="mobile-nav-link">Fonctionnement</a>
+                <a href="#secteurs" class="mobile-nav-link">Secteurs</a>
+                <a href="#tarifs" class="mobile-nav-link">Tarifs</a>
+                <a href="pages/temoignages.html" class="mobile-nav-link">Témoignages</a>
+                <a href="pages/blog.html" class="mobile-nav-link">Blog</a>
+                <a href="pages/demo.html" class="btn btn-primary btn-large">Démo gratuite →</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========================================
+         HERO SECTION
+         ======================================== -->
+    <section class="hero" id="main-content">
+        <div class="particles" id="hero-particles"></div>
+        <div class="hero-gradient-overlay"></div>
+
+        <div class="container hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge reveal">
+                    <span class="badge badge-accent">✨ Nouveau</span>
+                    <span class="hero-badge-text">Assistante IA disponible 24h/24</span>
+                </div>
+
+                <h1 class="hero-title reveal reveal-delay-1">
+                    Votre agenda se remplit.<br>
+                    <span class="gradient-text">Pendant que vous travaillez.</span>
+                </h1>
+
+                <p class="hero-subtitle reveal reveal-delay-2">
+                    NourAI répond à vos clients, présente vos services et confirme leurs rendez-vous — automatiquement, à toute heure, sans secrétaire.
+                </p>
+
+                <div class="hero-cta reveal reveal-delay-3">
+                    <a href="pages/demo.html" class="btn btn-primary btn-large">
+                        🚀 Demander ma démo gratuite
+                    </a>
+                    <a href="#fonctionnement" class="btn btn-ghost btn-large">
+                        Voir comment ça marche
+                    </a>
+                </div>
+
+                <div class="hero-stats reveal reveal-delay-4">
+                    <div class="hero-stat">
+                        <span class="hero-stat-number" data-target="70">0</span><span class="hero-stat-suffix">%</span>
+                        <span class="hero-stat-label">d'appels en moins</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number" data-target="24">0</span><span class="hero-stat-suffix">/7</span>
+                        <span class="hero-stat-label">disponibilité</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number" data-target="48">0</span><span class="hero-stat-suffix">h</span>
+                        <span class="hero-stat-label">pour être opérationnel</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal reveal-delay-2">
+                <div class="hero-chat-demo">
+                    <div class="chat-header">
+                        <div class="chat-avatar">
+                            <span>🤖</span>
+                        </div>
+                        <div class="chat-info">
+                            <span class="chat-name">Nour</span>
+                            <span class="chat-status">En ligne</span>
+                        </div>
+                        <div class="chat-actions">
+                            <span class="status-dot"></span>
+                        </div>
+                    </div>
+                    <div class="chat-messages">
+                        <div class="chat-message bot">
+                            <div class="chat-bubble">Bonjour ! 👋 Je suis Nour, votre assistante virtuelle. Je peux vous aider à prendre rendez-vous avec le Dr. Benali. Quel créneau vous conviendrait ?</div>
+                            <span class="chat-time">10:23</span>
+                        </div>
+                        <div class="chat-message user">
+                            <div class="chat-bubble">Bonjour, demain après-midi vers 15h ça serait possible ?</div>
+                            <span class="chat-time">10:24</span>
+                        </div>
+                        <div class="chat-message bot">
+                            <div class="chat-bubble">Parfait ! ✅ J'ai réservé votre rendez-vous demain à 15h00 avec le Dr. Benali. Vous recevrez un rappel 1h avant. À bientôt !</div>
+                            <span class="chat-time">10:24</span>
+                        </div>
+                        <div class="chat-typing">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="chat-input">
+                        <div class="chat-input-placeholder">Écrivez un message...</div>
+                        <button class="chat-send">➤</button>
+                    </div>
+                </div>
+
+                <div class="floating-card card-floating-1">
+                    <span class="floating-icon">✅</span>
+                    <div>
+                        <span class="floating-title">RDV confirmé</span>
+                        <span class="floating-subtitle">en 2 minutes</span>
+                    </div>
+                </div>
+
+                <div class="floating-card card-floating-2">
+                    <span class="floating-icon">🌍</span>
+                    <div>
+                        <span class="floating-title">Arabe · Français</span>
+                        <span class="floating-subtitle">· Anglais</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- ========================================
+         TRUST BADGES / LOGOS
+         ======================================== -->
+    <section class="trust-section">
+        <div class="container">
+            <p class="trust-label reveal">Ils nous font confiance</p>
+            <div class="trust-logos reveal">
+                <div class="trust-logo">🏥 Cabinet Médical Al Amal</div>
+                <div class="trust-logo">⚖️ K& Associés</div>
+                <div class="trust-logo">💆 Spa Lumière</div>
+                <div class="trust-logo">🏠 ImmoPlus</div>
+                <div class="trust-logo">🎓 CoachPro</div>
+                <div class="trust-logo">🔧 TechService</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FONCTIONNEMENT (How it works)
+         ======================================== -->
+    <section class="section section-how" id="fonctionnement">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Fonctionnement</span>
+                <h2 class="section-title">De l'installation à votre <span>premier RDV en 48h</span></h2>
+                <p class="section-subtitle">Pas de technique, pas de formation. Vous nous donnez vos infos, on s'occupe du reste.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card reveal reveal-delay-1">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">📋</div>
+                    <h3 class="step-title">On configure ensemble</h3>
+                    <p class="step-desc">Vos services, tarifs, créneaux. On personnalise l'IA à votre image en un appel de 30 min.</p>
+                    <span class="step-tag">Jour 1</span>
+                </div>
+
+                <div class="step-connector">
+                    <svg viewBox="0 0 100 20" fill="none">
+                        <path d="M0 10 Q25 0, 50 10 T100 10" stroke="url(#step-gradient)" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+                        <defs>
+                            <linearGradient id="step-gradient" x1="0" y1="0" x2="100" y2="0">
+                                <stop stop-color="#3b82f6"/>
+                                <stop offset="1" stop-color="#06b6d4"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+
+                <div class="step-card reveal reveal-delay-2">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">⚙️</div>
+                    <h3 class="step-title">On intègre sur votre site</h3>
+                    <p class="step-desc">Un copier-coller suffit. Compatible avec tous les sites web, ou on le fait pour vous.</p>
+                    <span class="step-tag">Jour 2</span>
+                </div>
+
+                <div class="step-connector">
+                    <svg viewBox="0 0 100 20" fill="none">
+                        <path d="M0 10 Q25 20, 50 10 T100 10" stroke="url(#step-gradient)" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+                    </svg>
+                </div>
+
+                <div class="step-card reveal reveal-delay-3">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">🤖</div>
+                    <h3 class="step-title">L'IA accueille vos clients</h3>
+                    <p class="step-desc">Elle répond, conseille, oriente et confirme les RDV — en votre nom, avec votre ton.</p>
+                    <span class="step-tag">Dès jour 3</span>
+                </div>
+
+                <div class="step-connector">
+                    <svg viewBox="0 0 100 20" fill="none">
+                        <path d="M0 10 Q25 0, 50 10 T100 10" stroke="url(#step-gradient)" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+                    </svg>
+                </div>
+
+                <div class="step-card reveal reveal-delay-4">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">📊</div>
+                    <h3 class="step-title">Vous suivez en temps réel</h3>
+                    <p class="step-desc">Tableau de bord : RDV pris, messages traités, taux de conversion. Tout est visible.</p>
+                    <span class="step-tag">En continu</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECTEURS
+         ======================================== -->
+    <section class="section section-sectors" id="secteurs">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Secteurs</span>
+                <h2 class="section-title">Pour tout professionnel qui <span>prend des rendez-vous</span></h2>
+                <p class="section-subtitle">NourAI s'adapte au vocabulaire, au ton et aux services de chaque métier.</p>
+            </div>
+
+            <div class="sectors-grid">
+                <a href="pages/secteurs.html#medical" class="sector-card reveal reveal-delay-1">
+                    <div class="sector-icon">🏥</div>
+                    <h3 class="sector-title">Cabinets médicaux</h3>
+                    <p class="sector-desc">Médecins, dentistes, kinés — patients pris en charge à toute heure.</p>
+                    <span class="sector-link">En savoir plus →</span>
+                </a>
+
+                <a href="pages/secteurs.html#juridique" class="sector-card reveal reveal-delay-2">
+                    <div class="sector-icon">⚖️</div>
+                    <h3 class="sector-title">Avocats & Notaires</h3>
+                    <p class="sector-desc">Qualification des demandes et prise de RDV sans standardiste.</p>
+                    <span class="sector-link">En savoir plus →</span>
+                </a>
+
+                <a href="pages/secteurs.html#bien-etre" class="sector-card reveal reveal-delay-3">
+                    <div class="sector-icon">💆</div>
+                    <h3 class="sector-title">Bien-être & Beauté</h3>
+                    <p class="sector-desc">Salons, spas, coachs — agenda plein, même la nuit et le week-end.</p>
+                    <span class="sector-link">En savoir plus →</span>
+                </a>
+
+                <a href="pages/secteurs.html#immobilier" class="sector-card reveal reveal-delay-1">
+                    <div class="sector-icon">🏠</div>
+                    <h3 class="sector-title">Immobilier</h3>
+                    <p class="sector-desc">Visites organisées automatiquement, prospects qualifiés instantanément.</p>
+                    <span class="sector-link">En savoir plus →</span>
+                </a>
+
+                <a href="pages/secteurs.html#formation" class="sector-card reveal reveal-delay-2">
+                    <div class="sector-icon">🎓</div>
+                    <h3 class="sector-title">Formation & Coaching</h3>
+                    <p class="sector-desc">Présentation des offres, inscription et suivi automatisés.</p>
+                    <span class="sector-link">En savoir plus →</span>
+                </a>
+
+                <a href="pages/secteurs.html#artisans" class="sector-card reveal reveal-delay-3">
+                    <div class="sector-icon">🔧</div>
+                    <h3 class="sector-title">Artisans & Services</h3>
+                    <p class="sector-desc">Devis, interventions et rappels sans décrocher le téléphone.</p>
+                    <span class="sector-link">En savoir plus →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         TÉMOIGNAGES
+         ======================================== -->
+    <section class="section section-testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Témoignages</span>
+                <h2 class="section-title">Ce que disent nos <span>premiers clients</span></h2>
+                <p class="section-subtitle">Des professionnels qui ont choisi de laisser l'IA gérer leur agenda.</p>
+            </div>
+
+            <div class="testimonials-carousel reveal">
+                <div class="testimonials-track" id="testimonials-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <blockquote class="testimonial-quote">"Depuis qu'on a NourAI, ma secrétaire ne passe plus ses journées à répondre au téléphone. Les patients adorent pouvoir prendre RDV à minuit si besoin."</blockquote>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">👨‍⚕️</div>
+                            <div class="testimonial-info">
+                                <span class="testimonial-name">Dr. Karim B.</span>
+                                <span class="testimonial-role">Médecin généraliste, Casablanca</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <blockquote class="testimonial-quote">"Installation en 48h comme promis. Le premier mois, +40% de rendez-vous pris en dehors des heures d'ouverture. Le ROI est immédiat."</blockquote>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">💼</div>
+                            <div class="testimonial-info">
+                                <span class="testimonial-name">Karim T.</span>
+                                <span class="testimonial-role">Cabinet d'avocat, Casablanca</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <blockquote class="testimonial-quote">"J'étais sceptique au début. Maintenant je ne pourrais plus m'en passer. L'IA parle exactement comme je le ferais avec mes clientes."</blockquote>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">💆</div>
+                            <div class="testimonial-info">
+                                <span class="testimonial-name">Nadia M.</span>
+                                <span class="testimonial-role">Coach bien-être, Tunis</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <blockquote class="testimonial-quote">"Mes clients peuvent prendre rendez-vous pour des visites même quand je suis en déplacement. C'est un vrai plus pour mon activité immobilière."</blockquote>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">🏠</div>
+                            <div class="testimonial-info">
+                                <span class="testimonial-name">Sami R.</span>
+                                <span class="testimonial-role">Agent immobilier, Alger</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonials-nav">
+                    <button class="testimonial-nav-btn" id="prev-testimonial" aria-label="Témoignage précédent">←</button>
+                    <div class="testimonials-dots" id="testimonials-dots"></div>
+                    <button class="testimonial-nav-btn" id="next-testimonial" aria-label="Témoignage suivant">→</button>
+                </div>
+            </div>
+
+            <div class="text-center reveal" style="margin-top: var(--space-xl);">
+                <a href="pages/temoignages.html" class="btn btn-secondary">Voir tous les témoignages</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         TARIFS
+         ======================================== -->
+    <section class="section section-pricing" id="tarifs">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Tarifs</span>
+                <h2 class="section-title">Simple, transparent, <span>sans surprise</span></h2>
+                <p class="section-subtitle">Commencez gratuitement. Passez au plan suivant quand vous êtes convaincu.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card reveal reveal-delay-1">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Starter</h3>
+                        <div class="pricing-price">
+                            <span class="pricing-amount">Gratuit</span>
+                            <span class="pricing-period">pendant 30 jours</span>
+                        </div>
+                        <p class="pricing-desc">Pour tester sans risque. Toutes les fonctions incluses pendant un mois.</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="pricing-check">✓</span> 1 assistant IA configuré</li>
+                        <li><span class="pricing-check">✓</span> 50 conversations / mois</li>
+                        <li><span class="pricing-check">✓</span> Intégration site web</li>
+                        <li><span class="pricing-check">✓</span> Support par email</li>
+                    </ul>
+                    <a href="pages/demo.html" class="btn btn-ghost btn-large pricing-cta">Commencer gratuitement</a>
+                </div>
+
+                <div class="pricing-card pricing-card-featured reveal reveal-delay-2">
+                    <div class="pricing-badge">⭐ Le plus choisi</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Pro</h3>
+                        <div class="pricing-price">
+                            <span class="pricing-amount">79€</span>
+                            <span class="pricing-period">par mois · sans engagement</span>
+                        </div>
+                        <p class="pricing-desc">Pour les professionnels qui veulent un agenda plein et zéro appel manqué.</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="pricing-check">✓</span> 1 assistant IA personnalisé</li>
+                        <li><span class="pricing-check">✓</span> Conversations illimitées</li>
+                        <li><span class="pricing-check">✓</span> Rappels automatiques clients</li>
+                        <li><span class="pricing-check">✓</span> Tableau de bord analytique</li>
+                        <li><span class="pricing-check">✓</span> Support prioritaire sous 4h</li>
+                        <li><span class="pricing-check">✓</span> Mises à jour incluses</li>
+                    </ul>
+                    <a href="pages/demo.html" class="btn btn-primary btn-large pricing-cta">Choisir le plan Pro</a>
+                </div>
+
+                <div class="pricing-card reveal reveal-delay-3">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Agence</h3>
+                        <div class="pricing-price">
+                            <span class="pricing-amount">Sur devis</span>
+                            <span class="pricing-period">multi-sites & multi-langues</span>
+                        </div>
+                        <p class="pricing-desc">Pour les groupes, cliniques ou agences gérant plusieurs établissements.</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="pricing-check">✓</span> Assistants multiples</li>
+                        <li><span class="pricing-check">✓</span> Multi-sites & multi-langues</li>
+                        <li><span class="pricing-check">✓</span> Intégration CRM / agenda</li>
+                        <li><span class="pricing-check">✓</span> Account manager dédié</li>
+                        <li><span class="pricing-check">✓</span> SLA garanti</li>
+                    </ul>
+                    <a href="pages/demo.html" class="btn btn-ghost btn-large pricing-cta">Nous contacter</a>
+                </div>
+            </div>
+
+            <div class="pricing-payment reveal">
+                <h3 class="pricing-payment-title">Paiement sécurisé</h3>
+                <div class="pricing-payment-methods">
+                    <div class="payment-method">
+                        <span class="payment-icon">💳</span>
+                        <div class="payment-info">
+                            <span class="payment-name">Stripe</span>
+                            <span class="payment-desc">Visa, Mastercard · SSL ✓</span>
+                        </div>
+                    </div>
+                    <div class="payment-method">
+                        <span class="payment-icon">🅿️</span>
+                        <div class="payment-info">
+                            <span class="payment-name">PayPal</span>
+                            <span class="payment-desc">200+ pays · Protection acheteur</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="pricing-payment-note">🔒 Paiement 100% sécurisé. Vos données bancaires ne sont jamais stockées sur nos serveurs. Annulation possible à tout moment.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FAQ
+         ======================================== -->
+    <section class="section section-faq" id="faq">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">FAQ</span>
+                <h2 class="section-title">Questions <span>fréquentes</span></h2>
+                <p class="section-subtitle">Tout ce que vous voulez savoir avant de commencer.</p>
+            </div>
+
+            <div class="faq-categories">
+                <button class="faq-tab active" data-category="general">Général</button>
+                <button class="faq-tab" data-category="technique">Technique</button>
+                <button class="faq-tab" data-category="tarifs">Tarifs</button>
+                <button class="faq-tab" data-category="securite">Sécurité</button>
+            </div>
+
+            <div class="faq-content" id="faq-content">
+                <div class="faq-item reveal" data-category="general">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Comment fonctionne NourAI concrètement ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>NourAI est un assistant virtuel qui s'intègre à votre site web ou vos canaux de communication (WhatsApp, Messenger). Elle discute avec vos clients, comprend leurs besoins, vérifie vos disponibilités et confirme les rendez-vous automatiquement. Vous recevez une notification pour chaque RDV pris.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" data-category="general">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Combien de temps pour l'installation ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>En 48h maximum. Le premier jour, on configure votre assistant lors d'un appel de 30 minutes. Le deuxième jour, on intègre le widget sur votre site (ou on vous guide). Dès le troisième jour, votre IA est opérationnelle.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" data-category="general">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Est-ce que mes clients sauront que c'est une IA ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>NourAI est transparente : elle se présente comme une assistante virtuelle. Mais sa conversation est si naturelle que beaucoup de clients ne réalisent pas qu'ils parlent à une IA. Vous choisissez le ton : professionnel, chaleureux, décontracté...</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" data-category="tarifs">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Que se passe-t-il si je veux annuler ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Vous pouvez annuler à tout moment, sans frais ni période d'engagement. Vos données vous appartiennent et peuvent être exportées avant résiliation.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" data-category="technique">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>NourAI parle quelle langue ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Arabe (darija incluse), Français et Anglais. L'IA détecte automatiquement la langue du client et répond dans la même langue. Vous pouvez aussi configurer une langue par défaut.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" data-category="securite">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Mes données sont-elles sécurisées ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolument. Nous utilisons le chiffrement AES-256, les serveurs sont en Europe (RGPD compliant), et nous ne revendons jamais vos données. Les données bancaires sont gérées par Stripe/PayPal, jamais stockées chez nous.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         CTA FINAL
+         ======================================== -->
+    <section class="section section-cta">
+        <div class="container">
+            <div class="cta-box reveal">
+                <div class="cta-content">
+                    <h2 class="cta-title">Prêt à voir NourAI en action chez vous ?</h2>
+                    <p class="cta-subtitle">Démo gratuite et personnalisée à votre secteur — sous 24h.</p>
+                    <a href="pages/demo.html" class="btn btn-primary btn-large cta-btn">
+                        🚀 Demander ma démo gratuite
+                    </a>
+                </div>
+                <div class="cta-visual">
+                    <div class="cta-chat-bubble">
+                        <span class="cta-emoji">✨</span>
+                        <p>"Bonjour ! Je suis prête à vous aider. Par où commençons-nous ?"</p>
+                        <span class="cta-typing">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="footer-logo-icon">🤖</span>
+                        <span class="footer-logo-text">Nour<span>AI</span></span>
+                    </a>
+                    <p class="footer-tagline">Votre assistante IA qui remplit votre agenda automatiquement.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Instagram">📸</a>
+                        <a href="#" aria-label="WhatsApp">💬</a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4 class="footer-title">Produit</h4>
+                    <ul>
+                        <li><a href="#fonctionnement">Fonctionnement</a></li>
+                        <li><a href="#secteurs">Secteurs</a></li>
+                        <li><a href="#tarifs">Tarifs</a></li>
+                        <li><a href="pages/demo.html">Démo gratuite</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4 class="footer-title">Ressources</h4>
+                    <ul>
+                        <li><a href="pages/blog.html">Blog</a></li>
+                        <li><a href="pages/temoignages.html">Témoignages</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="pages/secteurs.html">Guides par secteur</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4 class="footer-title">Contact</h4>
+                    <ul>
+                        <li><a href="mailto:contact@nourai.site">contact@nourai.site</a></li>
+                        <li><a href="pages/demo.html">Demander une démo</a></li>
+                        <li><a href="#">Devenir partenaire</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2025 NourAI. Tous droits réservés.</p>
+                <div class="footer-legal">
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="#">CGU</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================
+         CHATBOT WIDGET (Demo)
+         ======================================== -->
+    <div class="chatbot-widget" id="chatbot-widget">
+        <button class="chatbot-toggle" id="chatbot-toggle" aria-label="Ouvrir le chat">
+            <span class="chatbot-toggle-icon">💬</span>
+            <span class="chatbot-toggle-close">✕</span>
+        </button>
+        <div class="chatbot-panel" id="chatbot-panel">
+            <div class="chatbot-header">
+                <div class="chatbot-avatar">🤖</div>
+                <div class="chatbot-info">
+                    <span class="chatbot-name">Nour</span>
+                    <span class="chatbot-status">En ligne</span>
+                </div>
+                <button class="chatbot-close" id="chatbot-close" aria-label="Fermer le chat">✕</button>
+            </div>
+            <div class="chatbot-messages" id="chatbot-messages">
+                <div class="chatbot-message bot">
+                    <div class="chatbot-bubble">Bonjour ! 👋 Je suis Nour, l'assistante IA de NourAI. Je peux vous aider à découvrir comment automatiser vos prises de RDV. Par où souhaitez-vous commencer ?</div>
+                </div>
+            </div>
+            <div class="chatbot-quick-replies">
+                <button class="quick-reply">Voir les tarifs</button>
+                <button class="quick-reply">Demander une démo</button>
+                <button class="quick-reply">Comment ça marche ?</button>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" placeholder="Écrivez un message..." id="chatbot-input-field">
+                <button id="chatbot-send">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- STICKY CTA BAR -->
+    <div class="sticky-cta" id="sticky-cta">
+        <div class="container sticky-cta-inner">
+            <span class="sticky-cta-text">Prêt à automatiser vos RDV ?</span>
+            <a href="pages/demo.html" class="btn btn-primary btn-small">Démo gratuite →</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
